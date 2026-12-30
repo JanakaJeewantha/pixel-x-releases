@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
-  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-x-releases/releases/download/v1.0.0/app-update.zip", "sha256": "6587e21b5c978f457f5e863dff67e3149a928b7348922824c8050b9379a689d6", "size_bytes": 1166130 } ] },
-  "payload":    { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-x-releases/releases/download/v1.0.0/payload.zip",    "sha256": "147138b048f4b68907726f99ccfd321c51626f42b52e0bd8c7ca55b13ecd064a", "size_bytes": 10041780 } ] },
+  "version": "1.0.1",
+  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-x-releases/releases/download/v1.0.1/app-update.zip", "sha256": "1e11c273d6df6fb1a00cf2915c2bddc8acef624fc59446d1a4b28ceb88497399", "size_bytes": 1167364 } ] },
+  "payload":    { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-x-releases/releases/download/v1.0.1/payload.zip",    "sha256": "28f74479a8b16f2cbb09ffa575e99b83e6f99c5db3812a06c3e139d15c0deedb", "size_bytes": 10043014 } ] },
   "loader": {
-    "version": "1.0.0",
-    "url": "https://github.com/JanakaJeewantha/pixel-x-releases/releases/download/v1.0.0/PixelXSetup.exe",
-    "sha256": "5647699881ed31b11bd729d68733dc5f938041653841108bd8a6c02aa3f11db2"
+    "version": "1.0.1",
+    "url": "https://github.com/JanakaJeewantha/pixel-x-releases/releases/download/v1.0.1/PixelXSetup.exe",
+    "sha256": "5b741b8ccdb9a79c974794f89afe865882b1e6303ddca930c45df637553a24c6"
   }
 }
